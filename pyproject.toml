@@ -11,7 +11,7 @@ packages = [{include = "toolsmith"}]
 [tool.poetry.dependencies]
 python = "^3.9"
 pydantic = "^2.10.6"
-openai = "^1.67.0"
+openai = ">=2.30.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.5"
